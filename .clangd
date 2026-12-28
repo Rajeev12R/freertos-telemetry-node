@@ -1,0 +1,8 @@
+CompileFlags:
+  Add:
+    - -std=c11
+    - -I../include
+    - -I../../main/include
+    - -Imain/include
+    - -Wall
+    - -Wextra
